@@ -4,7 +4,7 @@ module Debounce_Top (
     output o_LED_1
 );
 
-wire w_Debounced_Switch
+wire w_Debounced_Switch;
 
 //instantiate module 1 Debounce Filter
 Debounce_Filter #(.DEBOUNCE_LIMIT(250000)) Debounce_Inst
@@ -88,10 +88,10 @@ endmodule
 /*
 command to compile and run:
 
-yosys -p "synth_ice40 -top Led_Toggle -json c4_p1_led_toggle.json" c4_p1_led_toggle.v
-nextpnr-ice40 --hx1k --package vq100 --pcf c4_p1_led_toggle.pcf --json c4_p1_led_toggle.json --asc c4_p1_led_toggle.asc
-icepack c4_p1_led_toggle.asc c4_p1_led_toggle.bin
-iceprog c4_p1_led_toggle.bin
+yosys -p "synth_ice40 -top Debounce_Top -json c5_p2_debounce.json" c5_p2_debounce.v
+nextpnr-ice40 --hx1k --package vq100 --pcf c5_p2_debounce.pcf --json c5_p2_debounce.json --asc c5_p2_debounce.asc
+icepack c5_p2_debounce.asc c5_p2_debounce.bin
+iceprog c5_p2_debounce.bin
 
 
 command to install the suite (x64 for intel, darwin for arm)
