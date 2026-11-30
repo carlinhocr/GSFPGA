@@ -32,6 +32,9 @@ module And_Gate_TB(); //no inputs or outputs declared
         #10;      
         //the following assert will fail, leave it on purpose to learn about asserts
         assert (w_Out == 1'b0);  
+        // # ASSERT: Error: ASRT_0301 testbench.sv(35): 
+        // Immediate assert condition (w_Out==1'b0) FAILED at time: 40ns, scope: And_Gate_TB
+
         $finish();
     end     
 endmodule
