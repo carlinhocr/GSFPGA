@@ -7,27 +7,48 @@ module Debounce_Top (
 wire w_Debounced_Switch
 
 //instantiate module 1 Debounce Filter
-
+Debounce_Filter #(.DEBOUNCE_LIMIT(250000)) Debounce_Inst
+    (.i_Clk(i_Clk),
+     .i_Bouncy(i_Switch_1),
+     .o_Debounced(w_Debounced_Switch)
+    );
 
 //instantiate module 2 Led Togger
-
+Led_Toggle Led_Toggle_Inst
+    (.i_Clk(i_Clk),
+     .i_Switch_1(w_Debounced_Switch),
+     .o_LED_1(o_LED_1)
+    );
+    
 endmodule
 
 
-module Debounce_Filter (
-
+module Debounce_Filter #(parameter DEBOUNCE_LIMIT = 20) (
+    input i_Clk,
+    input i_Bouncy,
+    output o_Debounced
 );
+    reg [$clog2(DEBOUNCE_LIMIT)-1:0] r_Count =0;
+    reg r_State = 1'b0;
+    always @(posedge i_Clk)
+    begin
+        if (i_Bouncy !== r_State && r_Count < DEBOUNCE_LIMIT - 1)
+        begin
+            r_Count <= r_Count + 1;
+        end
+        else if (r_Count == DEBOUNCE_LIMIT -1 )
+        begin
+            r_State <= i_Bouncy;
+            r_Count <= 0;
+        end
+        else
+        begin
+            r_Count <= 0;
+        end
+    end
 
+    assign o_Debounced = r_State;
 endmodule
-
-
-
-
-
-
-
-
-
 
 module Led_Toggle (
     input i_Clk,
