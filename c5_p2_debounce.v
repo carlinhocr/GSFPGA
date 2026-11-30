@@ -1,7 +1,7 @@
 module Debounce_Top (
-    input i_Clk.
+    input i_Clk,
     input i_Switch_1,
-    input o_LED_1
+    output o_LED_1
 );
 
 wire w_Debounced_Switch
@@ -19,7 +19,7 @@ Led_Toggle Led_Toggle_Inst
      .i_Switch_1(w_Debounced_Switch),
      .o_LED_1(o_LED_1)
     );
-    
+
 endmodule
 
 
