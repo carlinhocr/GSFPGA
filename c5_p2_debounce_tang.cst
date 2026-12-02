@@ -1,0 +1,40 @@
+// p2_debounce para Tang Primer 25K + Dock (equivalente al .pcf de la Go Board)
+// Solo IO_LOC (nextpnr-himbaechel). Compilar con sspi_as_gpio en nextpnr Y gowin_pack.
+//
+// DIFERENCIAS CON LA GO BOARD (ajustar en el Verilog):
+//  - Reloj de 50 MHz (no 25): duplicar las constantes de tiempo del debounce
+//    (ej.: 10 ms = 250_000 ciclos a 25 MHz -> 500_000 a 50 MHz).
+//  - Los pulsadores del PMOD_BTN dan 0 al apretar: invertir  (w_Switch_1 = ~i_Switch_1).
+//  - Los LEDs del PMOD_LED se prenden con 0: invertir la salida (o_LED_1 = ~r_LED_1).
+//  - Un pin no puede tener dos puertos: i_Reset va al bot坦n S1 del Dock (activo en alto).
+//
+// Los 3 PMOD del Dock, de izquierda a derecha:
+//   C (izquierda, confirmado): F5  G5  G7  G8  H8  H7  H5  J5   -> PMOD_BTN
+//   B (medio):                 A11 A10 E11 E10 K11 L11 L5  K5   -> PMOD_LED
+//   A (derecha):               G11 G10 D11 D10 B11 B10 C11 C10  -> libre
+
+// ---- Reloj y reset ----
+IO_LOC "i_Clk"   E2;   // 50 MHz
+IO_LOC "i_Reset" H11;  // boton S1 del Dock
+
+// ---- PMOD_BTN en PMOD C: pulsadores (activos en bajo) ----
+IO_LOC "i_Switch_1" F5;
+IO_LOC "i_Switch_2" G7;
+IO_LOC "i_Switch_3" H7;
+IO_LOC "i_Switch_4" J5;
+
+// ---- PMOD_BTN en PMOD C: switches ----
+IO_LOC "i_DIP_1" G5;
+IO_LOC "i_DIP_2" G8;
+IO_LOC "i_DIP_3" H8;
+IO_LOC "i_DIP_4" H5;
+
+// ---- PMOD_LED en PMOD B: 8 LEDs (activos en bajo) ----
+IO_LOC "o_LED_1" A11;
+IO_LOC "o_LED_2" A10;
+IO_LOC "o_LED_3" E11;
+IO_LOC "o_LED_4" E10;
+IO_LOC "o_LED_5" K11;
+IO_LOC "o_LED_6" L11;
+IO_LOC "o_LED_7" L5;
+IO_LOC "o_LED_8" K5;
