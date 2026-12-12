@@ -1,4 +1,62 @@
-module Shift_In (
+module Shift_In_LSB (
+  input            i_Clk,
+  input            i_Data,
+  output reg [7:0] o_Byte       = 8'h00,
+  output reg       o_Byte_Valid = 1'b0
+);
+
+  reg [7:0] r_Shift = 8'h00;
+  reg [2:0] r_Count = 3'd0;   // 0..7; de 7 pasa solo a 0
+
+  always @(posedge i_Clk) begin
+    r_Shift      <= {i_Data, r_Shift[7:1]};   // corre a la derecha
+    r_Count      <= r_Count + 1'b1;
+    o_Byte_Valid <= 1'b0;
+
+    // En este flanco r_Shift tiene solo 7 bits del byte;
+    // el octavo es el i_Data que entra ahora mismo.
+    if (r_Count == 3'd7) begin
+      o_Byte       <= {i_Data, r_Shift[7:1]};
+      o_Byte_Valid <= 1'b1;
+    end
+  end
+endmodule
+
+
+module Shift_Out_LSB (
+  input        i_Clk,
+  input  [7:0] i_Byte,
+  input        i_Load,
+  output       o_Data,
+  output       o_Active,
+  output       o_Ready
+);
+
+  reg [7:0] r_Shift  = 8'h00;
+  reg [2:0] r_Count  = 3'd0;
+  reg       r_Active = 1'b0;
+
+  assign o_Ready  = !r_Active || (r_Count == 3'd7);
+  assign o_Data   = r_Shift[0];
+  assign o_Active = r_Active;
+
+  always @(posedge i_Clk) begin
+    if (i_Load && o_Ready) begin
+      r_Shift  <= i_Byte;               // bit 0 sale ya en o_Data
+      r_Count  <= 3'd0;
+      r_Active <= 1'b1;
+    end else if (r_Active) begin
+      r_Shift <= {1'b0, r_Shift[7:1]};  // corre a la derecha, entra 0
+      r_Count <= r_Count + 1'b1;
+      if (r_Count == 3'd7)
+        r_Active <= 1'b0;               // ya salió el bit 7
+    end
+  end
+
+endmodule
+
+
+module Shift_In_MSB (
   input            i_Clk,
   input            i_Data,
   output reg [7:0] o_Byte       = 0,
@@ -26,7 +84,7 @@ endmodule
 
 
 
-module Shift_Out (
+module Shift_Out_MSB (
   input        i_Clk,
   input  [7:0] i_Byte,
   input        i_Load,
