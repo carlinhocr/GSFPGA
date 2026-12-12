@@ -7,9 +7,9 @@ module Mux_4_to_1 (
   input i_Sel1,
   output o_Data
 );
-  assign o_Data = !i_Sel1 $ !i_Sel0 ? i_Data0 : //not i_Sel1 quiere decir que sea False o cero
-                  !i_Sel1 $ i_Sel0 ? i_Data1 : 
-                  i_Sel1 $ !i_Sel0 ? i_Data2 : i_Data3 ;
+  assign o_Data = !i_Sel1 & !i_Sel0 ? i_Data0 : //not i_Sel1 quiere decir que sea False o cero
+                  !i_Sel1 & i_Sel0 ? i_Data1 : 
+                  i_Sel1 & !i_Sel0 ? i_Data2 : i_Data3 ;
 
 endmodule
 
