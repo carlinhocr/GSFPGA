@@ -8,10 +8,10 @@ module Demux_1_to_4 (
   output o_Data3
 );
 
-  assign o_Data0 = !i_Sel1 & !i_Sel0 ? i_Data0 : 1'b0;
-  assign o_Data1 = i_Sel1  & !i_Sel0 ? i_Data1 : 1'b0;
-  assign o_Data2 = !i_Sel1 & i_Sel0  ? i_Data2 : 1'b0;
-  assign o_Data3 = i_Sel1  & i_Sel0  ? i_Data3 : 1'b0;    
+  assign o_Data0 = !i_Sel1 & !i_Sel0 ? i_Data : 1'b0;
+  assign o_Data1 = i_Sel1  & !i_Sel0 ? i_Data : 1'b0;
+  assign o_Data2 = !i_Sel1 & i_Sel0  ? i_Data : 1'b0;
+  assign o_Data3 = i_Sel1  & i_Sel0  ? i_Data : 1'b0;    
 
 endmodule
 
