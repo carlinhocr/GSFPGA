@@ -475,22 +475,122 @@
         },
         "o_Data0": {
           "direction": "output",
-          "bits": [ "0" ]
+          "bits": [ 5 ]
         },
         "o_Data1": {
           "direction": "output",
-          "bits": [ "0" ]
+          "bits": [ 6 ]
         },
         "o_Data2": {
           "direction": "output",
-          "bits": [ "0" ]
+          "bits": [ 7 ]
         },
         "o_Data3": {
           "direction": "output",
-          "bits": [ "0" ]
+          "bits": [ 8 ]
         }
       },
       "cells": {
+        "o_Data0_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0000001100000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/Users/carlosrienzi/Documents/Programming/fpga/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:22.34-23.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 4 ],
+            "I2": [ 3 ],
+            "I3": [ 2 ],
+            "O": [ 5 ]
+          }
+        },
+        "o_Data1_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0000110000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/Users/carlosrienzi/Documents/Programming/fpga/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:22.34-23.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 4 ],
+            "I2": [ 3 ],
+            "I3": [ 2 ],
+            "O": [ 6 ]
+          }
+        },
+        "o_Data2_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0011000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/Users/carlosrienzi/Documents/Programming/fpga/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:22.34-23.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 4 ],
+            "I2": [ 3 ],
+            "I3": [ 2 ],
+            "O": [ 7 ]
+          }
+        },
+        "o_Data3_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "1100000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/Users/carlosrienzi/Documents/Programming/fpga/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:22.34-23.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 4 ],
+            "I2": [ 3 ],
+            "I3": [ 2 ],
+            "O": [ 8 ]
+          }
+        }
       },
       "netnames": {
         "i_Data": {
@@ -516,28 +616,28 @@
         },
         "o_Data0": {
           "hide_name": 0,
-          "bits": [ "0" ],
+          "bits": [ 5 ],
           "attributes": {
             "src": "c6_p2_demux.v:5.10-5.17"
           }
         },
         "o_Data1": {
           "hide_name": 0,
-          "bits": [ "0" ],
+          "bits": [ 6 ],
           "attributes": {
             "src": "c6_p2_demux.v:6.10-6.17"
           }
         },
         "o_Data2": {
           "hide_name": 0,
-          "bits": [ "0" ],
+          "bits": [ 7 ],
           "attributes": {
             "src": "c6_p2_demux.v:7.10-7.17"
           }
         },
         "o_Data3": {
           "hide_name": 0,
-          "bits": [ "0" ],
+          "bits": [ 8 ],
           "attributes": {
             "src": "c6_p2_demux.v:8.10-8.17"
           }
@@ -607,7 +707,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$456": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$448": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -624,7 +724,7 @@
             "Y": [ 11 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$457": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$449": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -641,7 +741,7 @@
             "Y": [ 10 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$458": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$450": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2218,7 +2318,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$519": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$511": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2235,7 +2335,7 @@
             "Y": [ 8 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$520": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$512": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2252,7 +2352,7 @@
             "Y": [ 9 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$521": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$513": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2269,7 +2369,7 @@
             "Y": [ 10 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$522": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$514": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2286,7 +2386,7 @@
             "Y": [ 11 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$523": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$515": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2303,7 +2403,7 @@
             "Y": [ 12 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$524": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$516": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2320,7 +2420,7 @@
             "Y": [ 13 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$525": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$517": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2337,7 +2437,7 @@
             "Y": [ 14 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$526": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$518": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2354,7 +2454,7 @@
             "Y": [ 15 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$527": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$519": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2371,7 +2471,7 @@
             "Y": [ 2 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$528": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$520": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2388,7 +2488,7 @@
             "Y": [ 3 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$529": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$521": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2405,7 +2505,7 @@
             "Y": [ 4 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$530": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$522": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2422,7 +2522,7 @@
             "Y": [ 5 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$531": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$523": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2439,7 +2539,7 @@
             "Y": [ 6 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$532": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$524": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2456,7 +2556,7 @@
             "Y": [ 7 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$533": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$525": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -2473,7 +2573,7 @@
             "Y": [ 16 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$534": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$526": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -4343,7 +4443,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$666": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$658": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -4395,7 +4495,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$668": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$660": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -4489,7 +4589,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$676": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$668": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -4506,7 +4606,7 @@
             "Y": [ 2 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$677": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$669": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -4523,7 +4623,7 @@
             "Y": [ 3 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$678": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$670": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -4540,7 +4640,7 @@
             "Y": [ 12 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$679": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$671": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -4704,7 +4804,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$692": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$684": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -4973,7 +5073,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$714": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$706": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -4990,7 +5090,7 @@
             "Y": [ 37 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$715": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$707": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5007,7 +5107,7 @@
             "Y": [ 36 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$716": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$708": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5024,7 +5124,7 @@
             "Y": [ 35 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$717": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$709": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5041,7 +5141,7 @@
             "Y": [ 34 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$718": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$710": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5058,7 +5158,7 @@
             "Y": [ 23 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$719": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$711": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5075,7 +5175,7 @@
             "Y": [ 24 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$720": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$712": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5092,7 +5192,7 @@
             "Y": [ 25 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$721": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$713": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5109,7 +5209,7 @@
             "Y": [ 26 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$722": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$714": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5126,7 +5226,7 @@
             "Y": [ 27 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$723": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$715": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5143,7 +5243,7 @@
             "Y": [ 28 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$724": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$716": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5160,7 +5260,7 @@
             "Y": [ 29 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$725": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$717": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5177,7 +5277,7 @@
             "Y": [ 30 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$726": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$718": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5194,7 +5294,7 @@
             "Y": [ 31 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$727": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$719": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5211,7 +5311,7 @@
             "Y": [ 33 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$728": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$720": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5539,7 +5639,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$736": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$728": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5556,7 +5656,7 @@
             "Y": [ 2 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$737": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$729": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5573,7 +5673,7 @@
             "Y": [ 11 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$738": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$730": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5729,7 +5829,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$748": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$740": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5746,7 +5846,7 @@
             "Y": [ 2 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$749": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$741": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5763,7 +5863,7 @@
             "Y": [ 11 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$750": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$742": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5921,7 +6021,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$758": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$750": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5938,7 +6038,7 @@
             "Y": [ 2 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$759": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$751": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -5955,7 +6055,7 @@
             "Y": [ 10 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$760": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$752": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -6139,7 +6239,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$778": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$770": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -6156,7 +6256,7 @@
             "Y": [ 21 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$779": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$771": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -6173,7 +6273,7 @@
             "Y": [ 20 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$780": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$772": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -6190,7 +6290,7 @@
             "Y": [ 19 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$781": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$773": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -6375,7 +6475,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$783": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$775": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -6431,7 +6531,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$786": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$778": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -6475,9 +6575,8 @@
     },
     "SB_LUT4": {
       "attributes": {
-        "blackbox": "00000000000000000000000000000001",
         "abc9_lut": "00000000000000000000000000000001",
-        "cells_not_processed": "00000000000000000000000000000001",
+        "blackbox": "00000000000000000000000000000001",
         "src": "/Users/carlosrienzi/Documents/Programming/fpga/oss-cad-suite/libexec/../share/yosys/ice40/cells_sim.v:177.1-225.10"
       },
       "parameter_default_values": {
@@ -6688,7 +6787,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$818": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$810": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -6705,7 +6804,7 @@
             "Y": [ 119 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$819": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$811": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -6722,7 +6821,7 @@
             "Y": [ 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$820": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$812": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -6739,7 +6838,7 @@
             "Y": [ 117 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$821": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$813": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7032,7 +7131,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$830": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$822": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7049,7 +7148,7 @@
             "Y": [ 20 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$831": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$823": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7066,7 +7165,7 @@
             "Y": [ 6 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$832": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$824": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7083,7 +7182,7 @@
             "Y": [ 4 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$833": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$825": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7100,7 +7199,7 @@
             "Y": [ 5 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$834": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$826": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7117,7 +7216,7 @@
             "Y": [ 3 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$835": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$827": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7319,7 +7418,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$844": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$836": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7336,7 +7435,7 @@
             "Y": [ 20 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$845": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$837": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7353,7 +7452,7 @@
             "Y": [ 6 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$846": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$838": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7370,7 +7469,7 @@
             "Y": [ 4 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$847": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$839": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7387,7 +7486,7 @@
             "Y": [ 5 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$848": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$840": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7404,7 +7503,7 @@
             "Y": [ 3 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$849": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$841": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7605,7 +7704,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$858": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$850": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7622,7 +7721,7 @@
             "Y": [ 20 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$859": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$851": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7639,7 +7738,7 @@
             "Y": [ 6 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$860": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$852": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7656,7 +7755,7 @@
             "Y": [ 4 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$861": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$853": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7673,7 +7772,7 @@
             "Y": [ 5 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$862": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$854": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7690,7 +7789,7 @@
             "Y": [ 3 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$863": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$855": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7882,7 +7981,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$872": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$864": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7899,7 +7998,7 @@
             "Y": [ 18 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$873": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$865": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7916,7 +8015,7 @@
             "Y": [ 4 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$874": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$866": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -7933,7 +8032,7 @@
             "Y": [ 3 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$875": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$867": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -8111,7 +8210,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$884": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$876": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -8128,7 +8227,7 @@
             "Y": [ 18 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$885": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$877": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -8145,7 +8244,7 @@
             "Y": [ 4 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$886": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$878": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -8162,7 +8261,7 @@
             "Y": [ 3 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$887": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$879": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -8437,7 +8536,7 @@
             "Y": [ 81 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$898": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$890": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -9046,7 +9145,7 @@
             "Y": [ 81 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$909": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$901": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -9655,7 +9754,7 @@
             "Y": [ 81 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$920": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$912": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -10264,7 +10363,7 @@
             "Y": [ 81 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$931": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$923": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -10750,7 +10849,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$937": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$929": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -10767,7 +10866,7 @@
             "Y": [ 9 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$938": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$930": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -10784,7 +10883,7 @@
             "Y": [ 8 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$939": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$931": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -10908,7 +11007,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$945": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$937": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -10925,7 +11024,7 @@
             "Y": [ 9 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$946": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$938": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -10942,7 +11041,7 @@
             "Y": [ 8 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$947": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$939": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11223,7 +11322,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$971": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$963": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11240,7 +11339,7 @@
             "Y": [ 35 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$972": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$964": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11257,7 +11356,7 @@
             "Y": [ 34 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$973": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$965": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11274,7 +11373,7 @@
             "Y": [ 37 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$974": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$966": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11291,7 +11390,7 @@
             "Y": [ 36 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$975": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$967": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11308,7 +11407,7 @@
             "Y": [ 41 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$976": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$968": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11325,7 +11424,7 @@
             "Y": [ 40 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$977": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$969": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11342,7 +11441,7 @@
             "Y": [ 25 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$978": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$970": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11359,7 +11458,7 @@
             "Y": [ 26 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$979": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$971": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11376,7 +11475,7 @@
             "Y": [ 27 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$980": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$972": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11393,7 +11492,7 @@
             "Y": [ 28 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$981": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$973": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11410,7 +11509,7 @@
             "Y": [ 29 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$982": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$974": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11427,7 +11526,7 @@
             "Y": [ 30 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$983": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$975": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11444,7 +11543,7 @@
             "Y": [ 31 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$984": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$976": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11461,7 +11560,7 @@
             "Y": [ 32 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$985": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$977": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11478,7 +11577,7 @@
             "Y": [ 33 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$986": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$978": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11495,7 +11594,7 @@
             "Y": [ 39 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$987": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$979": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11512,7 +11611,7 @@
             "Y": [ 38 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$988": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$980": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11529,7 +11628,7 @@
             "Y": [ 46 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$989": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$981": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11546,7 +11645,7 @@
             "Y": [ 47 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$990": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$982": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11563,7 +11662,7 @@
             "Y": [ 48 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$991": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$983": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11580,7 +11679,7 @@
             "Y": [ 49 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$992": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$984": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11597,7 +11696,7 @@
             "Y": [ 42 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$993": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$985": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11614,7 +11713,7 @@
             "Y": [ 43 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$994": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$986": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -11631,7 +11730,7 @@
             "Y": [ 44 ]
           }
         },
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$995": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$987": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
@@ -12037,7 +12136,7 @@
         }
       },
       "cells": {
-        "$auto$rtlil_bufnorm.cc:460:bufNormalize$1005": {
+        "$auto$rtlil_bufnorm.cc:460:bufNormalize$997": {
           "hide_name": 1,
           "type": "$buf",
           "parameters": {
